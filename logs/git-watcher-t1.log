@@ -1,0 +1,12 @@
+# Sanitized log — git-watcher process (t1)
+# Original filename pattern: codex-desktop-<session-uuid>-<pid>-t1-i1-<time>-0.log
+# Personal paths redacted: /Users/<redacted>/
+
+2026-03-28T07:39:25.067Z info [git-repo-watcher] Starting git repo watcher
+2026-03-28T07:39:25.086Z warning [git] git.command.complete aborted=false allowedNonZeroExitCodes=undefined command="git config --get remote.origin.url" commandArgs=["git","config","--get","remote.origin.url"] cwd="/Users/<redacted>/Documents/<project>/.git" durationMs=7 exitCode=1 failureReason=command_failed hostId=local id=ed94e5dc isRemote=false startTimeMs=1774683565079 subcommand=config timedOut=false
+2026-03-28T07:39:25.086Z info [git] [git-origins] worker-complete dirCount=1 elapsedMs=45 expandedWorktreeCount=1 hostId=local originCount=1
+2026-03-28T07:39:25.086Z info [git] [git-origins] worker-complete dirCount=1 elapsedMs=37 expandedWorktreeCount=1 hostId=local originCount=1
+2026-03-28T07:39:25.087Z info [git] [git-origins] worker-complete dirCount=1 elapsedMs=42 expandedWorktreeCount=1 hostId=local originCount=1
+2026-03-28T07:39:25.156Z warning [git] git.command.complete aborted=false allowedNonZeroExitCodes=undefined command="git rev-parse --abbrev-ref HEAD" commandArgs=["git","rev-parse","--abbrev-ref","HEAD"] cwd="/Users/<redacted>/Documents/<project>" durationMs=26 exitCode=128 failureReason=command_failed hostId=local id=c4145e4b isRemote=false startTimeMs=1774683565130 subcommand=rev-parse timedOut=false
+2026-03-28T07:39:25.158Z warning [git] git.command.complete aborted=false allowedNonZeroExitCodes=undefined command="git rev-parse --abbrev-ref HEAD" commandArgs=["git","rev-parse","--abbrev-ref","HEAD"] cwd="/Users/<redacted>/Documents/<project>" durationMs=34 exitCode=128 failureReason=command_failed hostId=local id=91d176ec isRemote=false startTimeMs=1774683565124 subcommand=rev-parse timedOut=false
+2026-03-28T07:39:25.355Z info [git] [git-origins] worker-complete dirCount=1 elapsedMs=14 expandedWorktreeCount=1 hostId=local originCount=1
